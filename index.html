@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Information Portal</h1>
+            <div class="header-controls">
+                <button id="darkModeToggle" class="btn btn-icon" aria-label="Toggle dark mode">
+                    <span class="icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <button id="loadPosts" class="btn btn-primary">Load Posts</button>
+                <button id="loadUsers" class="btn btn-primary">Load Users</button>
+                <button id="loadComments" class="btn btn-primary">Load Comments</button>
+            </div>
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search content..."
+                    aria-label="Search"
+                >
+                <button id="searchBtn" class="btn btn-secondary">Search</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div class="container">
+            <section class="content-section">
+                <div id="loadingIndicator" class="loading-indicator hidden">
+                    <div class="spinner"></div>
+                    <p>Loading data...</p>
+                </div>
+                
+                <div id="errorMessage" class="error-message hidden">
+                    <p>Failed to load data. Please try again.</p>
+                </div>
+
+                <div id="contentGrid" class="content-grid">
+                    <!-- Dynamic content will be inserted here -->
+                </div>
+
+                <div id="noResults" class="no-results hidden">
+                    <p>No results found for your search.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Dynamic Information Portal. Built with HTML5, CSS3 & JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
